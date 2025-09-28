@@ -1,0 +1,211 @@
+date,sku,product_name,qty,price
+2025-09-01,P101,Gold Chain,9,1500
+2025-09-01,P102,Imitation Jewellery Set,2,900
+2025-09-01,P103,Silver Anklet,3,600
+2025-09-01,P104,Diamond Earrings,8,1500
+2025-09-01,P105,Gold Bangles,6,1500
+2025-09-01,P106,Stone Bracelet,6,700
+2025-09-01,P107,Pearl Necklace,8,1500
+2025-09-02,P101,Gold Chain,8,1500
+2025-09-02,P102,Imitation Jewellery Set,4,900
+2025-09-02,P103,Silver Anklet,1,600
+2025-09-02,P104,Diamond Earrings,4,1500
+2025-09-02,P105,Gold Bangles,1,1500
+2025-09-02,P106,Stone Bracelet,7,700
+2025-09-02,P107,Pearl Necklace,6,1500
+2025-09-03,P101,Gold Chain,7,1500
+2025-09-03,P102,Imitation Jewellery Set,2,900
+2025-09-03,P103,Silver Anklet,1,600
+2025-09-03,P104,Diamond Earrings,7,1500
+2025-09-03,P105,Gold Bangles,3,1500
+2025-09-03,P106,Stone Bracelet,9,700
+2025-09-03,P107,Pearl Necklace,5,1500
+2025-09-04,P101,Gold Chain,9,1500
+2025-09-04,P102,Imitation Jewellery Set,8,900
+2025-09-04,P103,Silver Anklet,8,600
+2025-09-04,P104,Diamond Earrings,10,1500
+2025-09-04,P105,Gold Bangles,9,1500
+2025-09-04,P106,Stone Bracelet,6,700
+2025-09-04,P107,Pearl Necklace,6,1500
+2025-09-05,P101,Gold Chain,1,1500
+2025-09-05,P102,Imitation Jewellery Set,1,900
+2025-09-05,P103,Silver Anklet,8,600
+2025-09-05,P104,Diamond Earrings,2,1500
+2025-09-05,P105,Gold Bangles,3,1500
+2025-09-05,P106,Stone Bracelet,8,700
+2025-09-05,P107,Pearl Necklace,9,1500
+2025-09-06,P101,Gold Chain,4,1500
+2025-09-06,P102,Imitation Jewellery Set,1,900
+2025-09-06,P103,Silver Anklet,5,600
+2025-09-06,P104,Diamond Earrings,7,1500
+2025-09-06,P105,Gold Bangles,5,1500
+2025-09-06,P106,Stone Bracelet,2,700
+2025-09-06,P107,Pearl Necklace,1,1500
+2025-09-07,P101,Gold Chain,10,1500
+2025-09-07,P102,Imitation Jewellery Set,6,900
+2025-09-07,P103,Silver Anklet,8,600
+2025-09-07,P104,Diamond Earrings,5,1500
+2025-09-07,P105,Gold Bangles,8,1500
+2025-09-07,P106,Stone Bracelet,8,700
+2025-09-07,P107,Pearl Necklace,9,1500
+2025-09-08,P101,Gold Chain,5,1500
+2025-09-08,P102,Imitation Jewellery Set,8,900
+2025-09-08,P103,Silver Anklet,8,600
+2025-09-08,P104,Diamond Earrings,1,1500
+2025-09-08,P105,Gold Bangles,3,1500
+2025-09-08,P106,Stone Bracelet,3,700
+2025-09-08,P107,Pearl Necklace,4,1500
+2025-09-09,P101,Gold Chain,2,1500
+2025-09-09,P102,Imitation Jewellery Set,2,900
+2025-09-09,P103,Silver Anklet,4,600
+2025-09-09,P104,Diamond Earrings,5,1500
+2025-09-09,P105,Gold Bangles,4,1500
+2025-09-09,P106,Stone Bracelet,8,700
+2025-09-09,P107,Pearl Necklace,9,1500
+2025-09-10,P101,Gold Chain,8,1500
+2025-09-10,P102,Imitation Jewellery Set,6,900
+2025-09-10,P103,Silver Anklet,6,600
+2025-09-10,P104,Diamond Earrings,9,1500
+2025-09-10,P105,Gold Bangles,6,1500
+2025-09-10,P106,Stone Bracelet,4,700
+2025-09-10,P107,Pearl Necklace,7,1500
+2025-09-11,P101,Gold Chain,10,1500
+2025-09-11,P102,Imitation Jewellery Set,9,900
+2025-09-11,P103,Silver Anklet,1,600
+2025-09-11,P104,Diamond Earrings,8,1500
+2025-09-11,P105,Gold Bangles,6,1500
+2025-09-11,P106,Stone Bracelet,7,700
+2025-09-11,P107,Pearl Necklace,9,1500
+2025-09-12,P101,Gold Chain,10,1500
+2025-09-12,P102,Imitation Jewellery Set,8,900
+2025-09-12,P103,Silver Anklet,2,600
+2025-09-12,P104,Diamond Earrings,9,1500
+2025-09-12,P105,Gold Bangles,1,1500
+2025-09-12,P106,Stone Bracelet,1,700
+2025-09-12,P107,Pearl Necklace,5,1500
+2025-09-13,P101,Gold Chain,2,1500
+2025-09-13,P102,Imitation Jewellery Set,1,900
+2025-09-13,P103,Silver Anklet,2,600
+2025-09-13,P104,Diamond Earrings,9,1500
+2025-09-13,P105,Gold Bangles,1,1500
+2025-09-13,P106,Stone Bracelet,10,700
+2025-09-13,P107,Pearl Necklace,6,1500
+2025-09-14,P101,Gold Chain,2,1500
+2025-09-14,P102,Imitation Jewellery Set,9,900
+2025-09-14,P103,Silver Anklet,6,600
+2025-09-14,P104,Diamond Earrings,3,1500
+2025-09-14,P105,Gold Bangles,6,1500
+2025-09-14,P106,Stone Bracelet,10,700
+2025-09-14,P107,Pearl Necklace,1,1500
+2025-09-15,P101,Gold Chain,4,1500
+2025-09-15,P102,Imitation Jewellery Set,4,900
+2025-09-15,P103,Silver Anklet,1,600
+2025-09-15,P104,Diamond Earrings,7,1500
+2025-09-15,P105,Gold Bangles,7,1500
+2025-09-15,P106,Stone Bracelet,9,700
+2025-09-15,P107,Pearl Necklace,7,1500
+2025-09-16,P101,Gold Chain,6,1500
+2025-09-16,P102,Imitation Jewellery Set,7,900
+2025-09-16,P103,Silver Anklet,1,600
+2025-09-16,P104,Diamond Earrings,8,1500
+2025-09-16,P105,Gold Bangles,9,1500
+2025-09-16,P106,Stone Bracelet,6,700
+2025-09-16,P107,Pearl Necklace,6,1500
+2025-09-17,P101,Gold Chain,7,1500
+2025-09-17,P102,Imitation Jewellery Set,6,900
+2025-09-17,P103,Silver Anklet,7,600
+2025-09-17,P104,Diamond Earrings,9,1500
+2025-09-17,P105,Gold Bangles,7,1500
+2025-09-17,P106,Stone Bracelet,8,700
+2025-09-17,P107,Pearl Necklace,3,1500
+2025-09-18,P101,Gold Chain,7,1500
+2025-09-18,P102,Imitation Jewellery Set,4,900
+2025-09-18,P103,Silver Anklet,4,600
+2025-09-18,P104,Diamond Earrings,5,1500
+2025-09-18,P105,Gold Bangles,7,1500
+2025-09-18,P106,Stone Bracelet,1,700
+2025-09-18,P107,Pearl Necklace,1,1500
+2025-09-19,P101,Gold Chain,2,1500
+2025-09-19,P102,Imitation Jewellery Set,8,900
+2025-09-19,P103,Silver Anklet,1,600
+2025-09-19,P104,Diamond Earrings,9,1500
+2025-09-19,P105,Gold Bangles,6,1500
+2025-09-19,P106,Stone Bracelet,5,700
+2025-09-19,P107,Pearl Necklace,9,1500
+2025-09-20,P101,Gold Chain,7,1500
+2025-09-20,P102,Imitation Jewellery Set,4,900
+2025-09-20,P103,Silver Anklet,5,600
+2025-09-20,P104,Diamond Earrings,5,1500
+2025-09-20,P105,Gold Bangles,6,1500
+2025-09-20,P106,Stone Bracelet,1,700
+2025-09-20,P107,Pearl Necklace,5,1500
+2025-09-21,P101,Gold Chain,4,1500
+2025-09-21,P102,Imitation Jewellery Set,9,900
+2025-09-21,P103,Silver Anklet,9,600
+2025-09-21,P104,Diamond Earrings,1,1500
+2025-09-21,P105,Gold Bangles,1,1500
+2025-09-21,P106,Stone Bracelet,3,700
+2025-09-21,P107,Pearl Necklace,2,1500
+2025-09-22,P101,Gold Chain,3,1500
+2025-09-22,P102,Imitation Jewellery Set,6,900
+2025-09-22,P103,Silver Anklet,9,600
+2025-09-22,P104,Diamond Earrings,3,1500
+2025-09-22,P105,Gold Bangles,2,1500
+2025-09-22,P106,Stone Bracelet,8,700
+2025-09-22,P107,Pearl Necklace,9,1500
+2025-09-23,P101,Gold Chain,2,1500
+2025-09-23,P102,Imitation Jewellery Set,6,900
+2025-09-23,P103,Silver Anklet,10,600
+2025-09-23,P104,Diamond Earrings,2,1500
+2025-09-23,P105,Gold Bangles,10,1500
+2025-09-23,P106,Stone Bracelet,10,700
+2025-09-23,P107,Pearl Necklace,8,1500
+2025-09-24,P101,Gold Chain,4,1500
+2025-09-24,P102,Imitation Jewellery Set,5,900
+2025-09-24,P103,Silver Anklet,1,600
+2025-09-24,P104,Diamond Earrings,10,1500
+2025-09-24,P105,Gold Bangles,9,1500
+2025-09-24,P106,Stone Bracelet,2,700
+2025-09-24,P107,Pearl Necklace,1,1500
+2025-09-25,P101,Gold Chain,1,1500
+2025-09-25,P102,Imitation Jewellery Set,2,900
+2025-09-25,P103,Silver Anklet,6,600
+2025-09-25,P104,Diamond Earrings,2,1500
+2025-09-25,P105,Gold Bangles,7,1500
+2025-09-25,P106,Stone Bracelet,4,700
+2025-09-25,P107,Pearl Necklace,3,1500
+2025-09-26,P101,Gold Chain,7,1500
+2025-09-26,P102,Imitation Jewellery Set,1,900
+2025-09-26,P103,Silver Anklet,2,600
+2025-09-26,P104,Diamond Earrings,8,1500
+2025-09-26,P105,Gold Bangles,5,1500
+2025-09-26,P106,Stone Bracelet,8,700
+2025-09-26,P107,Pearl Necklace,2,1500
+2025-09-27,P101,Gold Chain,2,1500
+2025-09-27,P102,Imitation Jewellery Set,5,900
+2025-09-27,P103,Silver Anklet,3,600
+2025-09-27,P104,Diamond Earrings,7,1500
+2025-09-27,P105,Gold Bangles,8,1500
+2025-09-27,P106,Stone Bracelet,5,700
+2025-09-27,P107,Pearl Necklace,3,1500
+2025-09-28,P101,Gold Chain,10,1500
+2025-09-28,P102,Imitation Jewellery Set,5,900
+2025-09-28,P103,Silver Anklet,4,600
+2025-09-28,P104,Diamond Earrings,1,1500
+2025-09-28,P105,Gold Bangles,6,1500
+2025-09-28,P106,Stone Bracelet,4,700
+2025-09-28,P107,Pearl Necklace,2,1500
+2025-09-29,P101,Gold Chain,10,1500
+2025-09-29,P102,Imitation Jewellery Set,6,900
+2025-09-29,P103,Silver Anklet,5,600
+2025-09-29,P104,Diamond Earrings,2,1500
+2025-09-29,P105,Gold Bangles,10,1500
+2025-09-29,P106,Stone Bracelet,10,700
+2025-09-29,P107,Pearl Necklace,6,1500
+2025-09-30,P101,Gold Chain,5,1500
+2025-09-30,P102,Imitation Jewellery Set,5,900
+2025-09-30,P103,Silver Anklet,10,600
+2025-09-30,P104,Diamond Earrings,7,1500
+2025-09-30,P105,Gold Bangles,7,1500
+2025-09-30,P106,Stone Bracelet,2,700
+2025-09-30,P107,Pearl Necklace,9,1500
